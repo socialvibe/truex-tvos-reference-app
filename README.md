@@ -52,6 +52,10 @@ Server-side ad insertion via Google Ad Manager. The implementation lives in `Int
 - Already-played ad breaks are automatically skipped during normal playback
 - Pressing Menu dismisses the player and returns to the home screen
 
+## Documentation
+
+For the full Infillion iOS integration guide, see: https://socialvibe.github.io/infillion-ads-integration-docs/platforms/tvos/
+
 ## Setup
 
 1. Clone the repository
