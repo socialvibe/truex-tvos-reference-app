@@ -1,0 +1,33 @@
+{
+  "originHash" : "9ddca0cd940b27749522fdf4f38354e59339f43fb315145d4ad2d00b2338c343",
+  "pins" : [
+    {
+      "identity" : "swift-package-manager-google-interactive-media-ads-tvos",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/googleads/swift-package-manager-google-interactive-media-ads-tvos",
+      "state" : {
+        "revision" : "fe5a302eb17388077258b02e2a18e88f63100625",
+        "version" : "4.16.0"
+      }
+    },
+    {
+      "identity" : "truexadrenderer-tvos-swift-package-qa",
+      "kind" : "remoteSourceControl",
+      "location" : "git@github.com:socialvibe/TruexAdRenderer-tvOS-Swift-Package-QA.git",
+      "state" : {
+        "revision" : "477c5e3177b7d8b00537ddcdb004eba6be854a36",
+        "version" : "4.6.29"
+      }
+    },
+    {
+      "identity" : "tvos-xcframework",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Innovid/tvos-xcframework.git",
+      "state" : {
+        "revision" : "a78a11aea95660207d53dfe8402e464ddfa67123",
+        "version" : "1.7.35"
+      }
+    }
+  ],
+  "version" : 3
+}
