@@ -45,8 +45,10 @@ class SSAIGAMRefController: UIViewController {
         }
     }
 
-    override func viewDidDisappear(_ animated: Bool) {
-        super.viewDidDisappear(animated)
+    override func viewWillDisappear(_ animated: Bool) {
+        super.viewWillDisappear(animated)
+        
+        guard isMovingFromParent || isBeingDismissed else { return }
         tearDownInfillionAd()
         if let token = timeObserverToken {
             player.removeTimeObserver(token)
