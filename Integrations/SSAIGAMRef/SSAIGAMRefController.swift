@@ -225,6 +225,7 @@ extension SSAIGAMRefController: AVPlayerViewControllerDelegate {
 
     func playerViewControllerDidEndDismissalTransition(_ playerViewController: AVPlayerViewController) {
         // User pressed Menu to dismiss player; return to home screen
+        guard navigationController?.topViewController === self else { return }
         navigationController?.popViewController(animated: true)
     }
 }
