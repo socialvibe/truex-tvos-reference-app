@@ -117,7 +117,7 @@ class SSAIGAMRefController: UIViewController {
         // Calculate end time for placeholder ad (for no-credit fallback)
         let currentStreamSeconds = CMTimeGetSeconds(player.currentTime())
         let duration = ad.duration
-        if duration > 0 {
+        if currentStreamSeconds.isFinite, duration.isFinite, duration > 0 {
             lastInfillionAdEndTime = currentStreamSeconds + duration
         } else {
             lastInfillionAdEndTime = nil
