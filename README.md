@@ -54,7 +54,7 @@ Server-side ad insertion via Google Ad Manager. The implementation lives in `Int
 
 ## Documentation
 
-For the full Infillion iOS integration guide, see: https://socialvibe.github.io/infillion-ads-integration-docs/platforms/tvos/
+For the full Infillion tvOS integration guide, see the [integration docs](https://socialvibe.github.io/infillion-ads-integration-docs/platforms/tvos/).
 
 ## Setup
 
