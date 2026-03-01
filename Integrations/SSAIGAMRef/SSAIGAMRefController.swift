@@ -178,14 +178,18 @@ class SSAIGAMRefController: UIViewController {
 
         if earnedCredit {
             skipCurrentAdBreak()
+            player.play()
         } else if let lastInfillionAdEndTime {
             // Seek to near end of placeholder so fallback ads play
             let target = CMTime(seconds: max(0, floor(lastInfillionAdEndTime) - Self.seekOffset), preferredTimescale: 600)
-            player.seek(to: target, toleranceBefore: .zero, toleranceAfter: .zero)
+            player.seek(to: target, toleranceBefore: .zero, toleranceAfter: .zero) { [weak self] _ in
+                self?.player.play()
+            }
+        } else {
+            player.play()
         }
 
         lastInfillionAdEndTime = nil
-        player.play()
     }
 
     private func skipCurrentAdBreak() {
