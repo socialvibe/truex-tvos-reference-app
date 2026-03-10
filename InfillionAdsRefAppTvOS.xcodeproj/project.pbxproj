@@ -12,26 +12,26 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		4305F4F52F47EECB00E90B4B /* Integrations.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Integrations.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4305F4F52F47EECB00E90B4B /* InfillionAdsRefAppTvOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = InfillionAdsRefAppTvOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		4305F5202F48200000E90B4B /* Exceptions for "Integrations" folder in "Integrations" target */ = {
+		4305F5202F48200000E90B4B /* Exceptions for "InfillionAdsRefAppTvOS" folder in "InfillionAdsRefAppTvOS" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 4305F4F42F47EECB00E90B4B /* Integrations */;
+			target = 4305F4F42F47EECB00E90B4B /* InfillionAdsRefAppTvOS */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		4305F4F72F47EECB00E90B4B /* Integrations */ = {
+		4305F4F72F47EECB00E90B4B /* InfillionAdsRefAppTvOS */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				4305F5202F48200000E90B4B /* Exceptions for "Integrations" folder in "Integrations" target */,
+				4305F5202F48200000E90B4B /* Exceptions for "InfillionAdsRefAppTvOS" folder in "InfillionAdsRefAppTvOS" target */,
 			);
-			path = Integrations;
+			path = InfillionAdsRefAppTvOS;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -52,7 +52,7 @@
 		4305F4EC2F47EECB00E90B4B = {
 			isa = PBXGroup;
 			children = (
-				4305F4F72F47EECB00E90B4B /* Integrations */,
+				4305F4F72F47EECB00E90B4B /* InfillionAdsRefAppTvOS */,
 				4305F4F62F47EECB00E90B4B /* Products */,
 			);
 			sourceTree = "<group>";
@@ -60,7 +60,7 @@
 		4305F4F62F47EECB00E90B4B /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				4305F4F52F47EECB00E90B4B /* Integrations.app */,
+				4305F4F52F47EECB00E90B4B /* InfillionAdsRefAppTvOS.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -68,9 +68,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		4305F4F42F47EECB00E90B4B /* Integrations */ = {
+		4305F4F42F47EECB00E90B4B /* InfillionAdsRefAppTvOS */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 4305F5062F47EECC00E90B4B /* Build configuration list for PBXNativeTarget "Integrations" */;
+			buildConfigurationList = 4305F5062F47EECC00E90B4B /* Build configuration list for PBXNativeTarget "InfillionAdsRefAppTvOS" */;
 			buildPhases = (
 				4305F4F12F47EECB00E90B4B /* Sources */,
 				4305F4F22F47EECB00E90B4B /* Frameworks */,
@@ -81,15 +81,15 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				4305F4F72F47EECB00E90B4B /* Integrations */,
+				4305F4F72F47EECB00E90B4B /* InfillionAdsRefAppTvOS */,
 			);
-			name = Integrations;
+			name = InfillionAdsRefAppTvOS;
 			packageProductDependencies = (
 				4305F5162F48037700E90B4B /* GoogleInteractiveMediaAdsTvOS */,
 				4305F5192F48182F00E90B4B /* TruexAdRenderer */,
 			);
-			productName = Integrations;
-			productReference = 4305F4F52F47EECB00E90B4B /* Integrations.app */;
+			productName = InfillionAdsRefAppTvOS;
+			productReference = 4305F4F52F47EECB00E90B4B /* InfillionAdsRefAppTvOS.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -107,7 +107,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 4305F4F02F47EECB00E90B4B /* Build configuration list for PBXProject "Integrations" */;
+			buildConfigurationList = 4305F4F02F47EECB00E90B4B /* Build configuration list for PBXProject "InfillionAdsRefAppTvOS" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -125,7 +125,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				4305F4F42F47EECB00E90B4B /* Integrations */,
+				4305F4F42F47EECB00E90B4B /* InfillionAdsRefAppTvOS */,
 			);
 		};
 /* End PBXProject section */
@@ -278,7 +278,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = Integrations/Info.plist;
+				INFOPLIST_FILE = InfillionAdsRefAppTvOS/Info.plist;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
@@ -287,7 +287,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.truex.tvos.Integrations;
+				PRODUCT_BUNDLE_IDENTIFIER = com.truex.tvos.InfillionAdsRefAppTvOS;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -304,7 +304,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = Integrations/Info.plist;
+				INFOPLIST_FILE = InfillionAdsRefAppTvOS/Info.plist;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
@@ -313,7 +313,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.truex.tvos.Integrations;
+				PRODUCT_BUNDLE_IDENTIFIER = com.truex.tvos.InfillionAdsRefAppTvOS;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -325,7 +325,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		4305F4F02F47EECB00E90B4B /* Build configuration list for PBXProject "Integrations" */ = {
+		4305F4F02F47EECB00E90B4B /* Build configuration list for PBXProject "InfillionAdsRefAppTvOS" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				4305F5042F47EECC00E90B4B /* Debug */,
@@ -334,7 +334,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		4305F5062F47EECC00E90B4B /* Build configuration list for PBXNativeTarget "Integrations" */ = {
+		4305F5062F47EECC00E90B4B /* Build configuration list for PBXNativeTarget "InfillionAdsRefAppTvOS" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				4305F5072F47EECC00E90B4B /* Debug */,
