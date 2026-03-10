@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder.AppleTV.Storyboard" version="3.0" toolsVersion="13122.16" targetRuntime="AppleTV" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="SSAIGAM-Id">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--SSAI GAM Ref Controller-->
+        <scene sceneID="SSAIGAM-Scene">
+            <objects>
+                <viewController id="SSAIGAM-Id" customClass="SSAIGAMRefController" customModule="InfillionAdsRefAppTvOS" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="SSAIGAM-View">
+                        <rect key="frame" x="0.0" y="0.0" width="1920" height="1080"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="large" animating="YES" translatesAutoresizingMaskIntoConstraints="NO" id="SSAIGAM-Spinner">
+                                <rect key="frame" x="941" y="521" width="37" height="37"/>
+                                <color key="color" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </activityIndicatorView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="SSAIGAM-Safe"/>
+                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="SSAIGAM-Spinner" firstAttribute="centerX" secondItem="SSAIGAM-View" secondAttribute="centerX" id="SSAIGAM-CX"/>
+                            <constraint firstItem="SSAIGAM-Spinner" firstAttribute="centerY" secondItem="SSAIGAM-View" secondAttribute="centerY" id="SSAIGAM-CY"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="spinner" destination="SSAIGAM-Spinner" id="SSAIGAM-SpinnerOutlet"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="SSAIGAM-FR" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="140" y="24"/>
+        </scene>
+    </scenes>
+</document>
